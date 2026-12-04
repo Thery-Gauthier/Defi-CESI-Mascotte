@@ -1,0 +1,133 @@
+{
+    "regles": [
+        {
+            "id": "R-P2-01",
+            "nom": "Ressource basse",
+            "condition": "Quantité d'eau, de nourriture ou d'énergie sous le seuil du module ressources.",
+            "gravite": "Selon le niveau bas ou critique transmis",
+            "type": "ressource",
+            "retour": "Retour au-dessus du seuil : résolution proposée."
+        },
+        {
+            "id": "R-P2-02",
+            "nom": "Batterie basse",
+            "condition": "Batterie liée à un équipement ou à un robot sous son seuil. Une seule quantité, lue dans la ressource.",
+            "gravite": "Moyenne puis critique",
+            "type": "ressource",
+            "retour": "Recharge au-dessus du seuil : résolution proposée."
+        },
+        {
+            "id": "R-P2-03",
+            "nom": "Équipement indisponible",
+            "condition": "Équipement en panne ou à vérifier, signalé par le module équipements.",
+            "gravite": "Élevée ou critique",
+            "type": "urgence",
+            "retour": "Retour opérationnel : résolution proposée."
+        },
+        {
+            "id": "R-P2-04",
+            "nom": "Robot indisponible",
+            "condition": "Robot simulé en panne ou indisponible.",
+            "gravite": "Critique",
+            "type": "robot",
+            "retour": "Réparation simulée : résolution proposée."
+        },
+        {
+            "id": "R-P2-05",
+            "nom": "Détection CH2019",
+            "condition": "Observation de démonstration du CH2019. L'alerte est toujours Critique, même si l'observation est saisie plus bas.",
+            "gravite": "Critique",
+            "type": "environnement",
+            "retour": "Manuel."
+        },
+        {
+            "id": "R-P2-06",
+            "nom": "Environnement",
+            "condition": "Température, humidité ou vent hors des seuils du module environnement.",
+            "gravite": "Moyenne ou critique",
+            "type": "environnement",
+            "retour": "Retour dans la plage : résolution proposée."
+        },
+        {
+            "id": "R-SANTE-FC",
+            "nom": "Rythme cardiaque",
+            "condition": "Seuils lus uniquement dans config_physiologie.json.",
+            "gravite": "Configurée",
+            "type": "sante",
+            "retour": "Retour dans la plage, hystérésis comprise."
+        },
+        {
+            "id": "R-SANTE-TEMP",
+            "nom": "Température corporelle",
+            "condition": "Seuils lus uniquement dans config_physiologie.json.",
+            "gravite": "Configurée",
+            "type": "sante",
+            "retour": "Retour dans la plage, hystérésis comprise."
+        },
+        {
+            "id": "R-SANTE-HYD",
+            "nom": "Hydratation",
+            "condition": "Seuils lus uniquement dans config_physiologie.json.",
+            "gravite": "Configurée",
+            "type": "sante",
+            "retour": "Retour dans la plage, hystérésis comprise."
+        },
+        {
+            "id": "R-SANTE-FAT",
+            "nom": "Fatigue estimée",
+            "condition": "Score simulé. Indisponible si une entrée manque.",
+            "gravite": "Configurée",
+            "type": "sante",
+            "retour": "Retour sous le seuil."
+        },
+        {
+            "id": "R-IMMO",
+            "nom": "Immobilité",
+            "condition": "Position simulée inchangée pendant le délai de config_teleassistance.json.",
+            "gravite": "Moyenne",
+            "type": "navigation",
+            "retour": "Déplacement observé."
+        },
+        {
+            "id": "R-PRES",
+            "nom": "Présence",
+            "condition": "Confirmation locale absente après l'échéance. Combinée à l'immobilité, la gravité passe à Critique.",
+            "gravite": "Élevée, Critique si immobilité",
+            "type": "communication",
+            "retour": "Confirmation locale : résolution proposée."
+        },
+        {
+            "id": "R-NAV",
+            "nom": "Itinéraire",
+            "condition": "Distance simulée au plus proche point d'itinéraire supérieure au seuil.",
+            "gravite": "Moyenne",
+            "type": "navigation",
+            "retour": "Retour à proximité de l'itinéraire."
+        },
+        {
+            "id": "R-COM",
+            "nom": "Liaison",
+            "condition": "Changement d'état de la liaison de démonstration, ou perte de communication d'un robot.",
+            "gravite": "Élevée",
+            "type": "communication",
+            "retour": "Liaison rétablie : résolution proposée."
+        },
+        {
+            "id": "R-DONNEE",
+            "nom": "Donnée absente",
+            "condition": "Mesure non reçue ou météo obsolète. Ne déclenche pas un seuil.",
+            "gravite": "Moyenne",
+            "type": "communication",
+            "retour": "Nouvelle valeur récente."
+        },
+        {
+            "id": "R-AIDE",
+            "nom": "Demande d'aide simulée",
+            "condition": "Action volontaire de l'explorateur. Aucun secours réel.",
+            "gravite": "Élevée",
+            "type": "urgence",
+            "retour": "Manuel."
+        }
+    ],
+    "schema_version": 1
+}

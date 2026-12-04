@@ -1,0 +1,18 @@
+{
+    "releve": {
+        "id": "ENV-068",
+        "sortie_id": null,
+        "lieu": "Camp de base (fictif)",
+        "temperature_c": 13.4,
+        "humidite_pourcent": 84.2,
+        "vent_kmh": 18.3,
+        "horodatage": "2026-12-04T05:05:31",
+        "source": "simulation",
+        "est_simulation": true,
+        "note": null,
+        "simulation": true
+    },
+    "reseau_disponible": true,
+    "fraicheur_notifiee": "a_jour",
+    "schema_version": 1
+}

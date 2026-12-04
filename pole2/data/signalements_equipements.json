@@ -1,0 +1,57 @@
+{
+    "schema_version": 1,
+    "enregistrements": [
+        {
+            "id": "SIG-001",
+            "equipement_id": "EQP-032",
+            "horodatage": "2026-12-04T02:05:39",
+            "type": "changement_etat",
+            "etat_avant": "operationnel",
+            "etat_apres": "a_verifier",
+            "description": "Dernier contrôle ancien (démonstration).",
+            "auteur": "explorateur",
+            "resolu": false,
+            "source_donnee": "simulation",
+            "simulation": true
+        },
+        {
+            "id": "SIG-002",
+            "equipement_id": "EQP-038",
+            "horodatage": "2026-12-04T02:05:39",
+            "type": "changement_etat",
+            "etat_avant": "operationnel",
+            "etat_apres": "maintenance",
+            "description": "Ampoule de rechange à poser (simulation).",
+            "auteur": "explorateur",
+            "resolu": false,
+            "source_donnee": "simulation",
+            "simulation": true
+        },
+        {
+            "id": "SIG-003",
+            "equipement_id": "EQP-039",
+            "horodatage": "2026-12-04T02:05:39",
+            "type": "changement_etat",
+            "etat_avant": "operationnel",
+            "etat_apres": "en_panne",
+            "description": "Connecteur simulé hors d'usage. Équipement non critique.",
+            "auteur": "explorateur",
+            "resolu": false,
+            "source_donnee": "simulation",
+            "simulation": true
+        },
+        {
+            "id": "SIG-004",
+            "equipement_id": "EQP-039",
+            "horodatage": "2026-12-04T02:05:39",
+            "type": "panne",
+            "etat_avant": null,
+            "etat_apres": "en_panne",
+            "description": "Connecteur simulé hors d'usage. Équipement non critique.",
+            "auteur": "explorateur",
+            "resolu": false,
+            "source_donnee": "simulation",
+            "simulation": true
+        }
+    ]
+}

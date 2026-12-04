@@ -1,0 +1,16 @@
+{
+    "fournisseur": "simulation",
+    "fraicheur_minutes_a_jour": 15,
+    "fraicheur_minutes_ancienne": 60,
+    "retention_jours": 30,
+    "limite_releves_par_jour": 2000,
+    "graine": 2018,
+    "temp_min_nuit": 12,
+    "temp_max_jour": 34,
+    "reseau_indisponible": false,
+    "episode": null,
+    "lieu": "Camp de base (fictif)",
+    "url_externe": "",
+    "cle_api_environnement": "",
+    "schema_version": 1
+}

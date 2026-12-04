@@ -1,0 +1,230 @@
+{
+    "schema_version": 1,
+    "enregistrements": [
+        {
+            "id": "CHK-001",
+            "nom": "Trousse de premiers secours",
+            "categorie": "sante_secours",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-002",
+            "nom": "Couverture de survie",
+            "categorie": "sante_secours",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-003",
+            "nom": "Médicaments personnels",
+            "categorie": "sante_secours",
+            "obligatoire": false,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-004",
+            "nom": "Réserve d'eau suffisante",
+            "categorie": "eau",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-005",
+            "nom": "Purificateur d'eau",
+            "categorie": "eau",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-006",
+            "nom": "Gourde de secours",
+            "categorie": "eau",
+            "obligatoire": false,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-007",
+            "nom": "Rations pour la durée prévue",
+            "categorie": "nourriture",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-008",
+            "nom": "Ration de réserve",
+            "categorie": "nourriture",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-009",
+            "nom": "Snacks énergétiques",
+            "categorie": "nourriture",
+            "obligatoire": false,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-010",
+            "nom": "Batteries chargées",
+            "categorie": "energie",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-011",
+            "nom": "Batterie de secours",
+            "categorie": "energie",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-012",
+            "nom": "Panneau solaire portable",
+            "categorie": "energie",
+            "obligatoire": false,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-013",
+            "nom": "Radio testée",
+            "categorie": "communication",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-014",
+            "nom": "Canal de contact avec la base défini",
+            "categorie": "communication",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-015",
+            "nom": "Balise de détresse",
+            "categorie": "communication",
+            "obligatoire": false,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-016",
+            "nom": "Itinéraire chargé",
+            "categorie": "navigation",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-017",
+            "nom": "Point de retour confirmé",
+            "categorie": "navigation",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-018",
+            "nom": "Boussole",
+            "categorie": "navigation",
+            "obligatoire": false,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-019",
+            "nom": "QrX16 vérifié",
+            "categorie": "robots",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-020",
+            "nom": "CH2019 vérifié",
+            "categorie": "robots",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-021",
+            "nom": "Batteries des robots chargées",
+            "categorie": "robots",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-022",
+            "nom": "Tente ou abri",
+            "categorie": "camp_survie",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-023",
+            "nom": "Couteau multifonction",
+            "categorie": "camp_survie",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-024",
+            "nom": "Lampe frontale",
+            "categorie": "camp_survie",
+            "obligatoire": true,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        },
+        {
+            "id": "CHK-025",
+            "nom": "Cordage",
+            "categorie": "camp_survie",
+            "obligatoire": false,
+            "verifie": false,
+            "note": null,
+            "date_verification": null
+        }
+    ]
+}

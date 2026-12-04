@@ -1,0 +1,389 @@
+{
+    "schema_version": 1,
+    "enregistrements": [
+        {
+            "id": "ROB-QRX16-SRT-001",
+            "sortie_id": "SRT-001",
+            "type": "qrx16",
+            "nom": "QrX16",
+            "statut": "actif",
+            "etat_communication": "connectee",
+            "seuil_batterie_bas": 25,
+            "seuil_batterie_critique": 10,
+            "ressource_id": "RES-005",
+            "equipement_id": "EQP-010",
+            "derniere_mise_a_jour": "2026-12-04T02:05:37",
+            "position_actuelle": {
+                "latitude": -24.748,
+                "longitude": 15.302,
+                "horodatage": "2026-12-04T02:05:37",
+                "fiable": true,
+                "simulation": true
+            },
+            "derniere_position_connue": {
+                "latitude": -24.748,
+                "longitude": 15.302,
+                "horodatage": "2026-12-04T02:05:37",
+                "fiable": true,
+                "simulation": true
+            },
+            "notes": "Position simulée près du camp.",
+            "fige": true,
+            "source_donnee": "simulation",
+            "simulation": true,
+            "description": "Robot 4x4 autonome accompagnant l'explorateur (simulation)",
+            "mission_en_cours": "accompagnement",
+            "capacite_chargement_kg": 40
+        },
+        {
+            "id": "ROB-CH2019-SRT-001",
+            "sortie_id": "SRT-001",
+            "type": "ch2019",
+            "nom": "CH2019",
+            "statut": "actif",
+            "etat_communication": "connectee",
+            "seuil_batterie_bas": 25,
+            "seuil_batterie_critique": 10,
+            "ressource_id": "RES-006",
+            "equipement_id": "EQP-011",
+            "derniere_mise_a_jour": "2026-12-04T02:05:37",
+            "position_actuelle": {
+                "latitude": -24.7492,
+                "longitude": 15.2994,
+                "horodatage": "2026-12-04T02:05:37",
+                "fiable": true,
+                "simulation": true
+            },
+            "derniere_position_connue": {
+                "latitude": -24.7492,
+                "longitude": 15.2994,
+                "horodatage": "2026-12-04T02:05:37",
+                "fiable": true,
+                "simulation": true
+            },
+            "notes": "Capteurs de démonstration.",
+            "fige": true,
+            "source_donnee": "simulation",
+            "simulation": true,
+            "description": "Petit robot de surveillance doté de capteurs (simulation)",
+            "capteurs": [
+                {
+                    "id": "CAP-TEMP",
+                    "nom": "Température",
+                    "type": "temperature",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": "°C",
+                    "horodatage": null,
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-HUM",
+                    "nom": "Humidité",
+                    "type": "humidite",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": "%",
+                    "horodatage": null,
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-IR",
+                    "nom": "Caméra infrarouge",
+                    "type": "camera_infrarouge",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": null,
+                    "horodatage": "2026-12-04T02:05:37",
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-MVT",
+                    "nom": "Détecteur de mouvement",
+                    "type": "detecteur_mouvement",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": null,
+                    "horodatage": "2026-12-04T02:05:37",
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-AIR",
+                    "nom": "Qualité de l'air",
+                    "type": "qualite_air",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": "indice",
+                    "horodatage": null,
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-SON",
+                    "nom": "Niveau sonore",
+                    "type": "niveau_sonore",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": "dB",
+                    "horodatage": null,
+                    "simulation": true
+                }
+            ]
+        },
+        {
+            "id": "ROB-QRX16-SRT-002",
+            "sortie_id": "SRT-002",
+            "type": "qrx16",
+            "nom": "QrX16",
+            "statut": "actif",
+            "etat_communication": "connectee",
+            "seuil_batterie_bas": 25,
+            "seuil_batterie_critique": 10,
+            "ressource_id": "RES-011",
+            "equipement_id": "EQP-023",
+            "derniere_mise_a_jour": "2026-12-04T02:05:38",
+            "position_actuelle": {
+                "latitude": -24.748,
+                "longitude": 15.302,
+                "horodatage": "2026-12-04T02:05:38",
+                "fiable": true,
+                "simulation": true
+            },
+            "derniere_position_connue": {
+                "latitude": -24.748,
+                "longitude": 15.302,
+                "horodatage": "2026-12-04T02:05:38",
+                "fiable": true,
+                "simulation": true
+            },
+            "notes": "Position simulée près du camp.",
+            "fige": true,
+            "source_donnee": "simulation",
+            "simulation": true,
+            "description": "Robot 4x4 autonome accompagnant l'explorateur (simulation)",
+            "mission_en_cours": "accompagnement",
+            "capacite_chargement_kg": 40
+        },
+        {
+            "id": "ROB-CH2019-SRT-002",
+            "sortie_id": "SRT-002",
+            "type": "ch2019",
+            "nom": "CH2019",
+            "statut": "actif",
+            "etat_communication": "connectee",
+            "seuil_batterie_bas": 25,
+            "seuil_batterie_critique": 10,
+            "ressource_id": "RES-012",
+            "equipement_id": "EQP-024",
+            "derniere_mise_a_jour": "2026-12-04T02:05:38",
+            "position_actuelle": {
+                "latitude": -24.7492,
+                "longitude": 15.2994,
+                "horodatage": "2026-12-04T02:05:38",
+                "fiable": true,
+                "simulation": true
+            },
+            "derniere_position_connue": {
+                "latitude": -24.7492,
+                "longitude": 15.2994,
+                "horodatage": "2026-12-04T02:05:38",
+                "fiable": true,
+                "simulation": true
+            },
+            "notes": "Capteurs de démonstration.",
+            "fige": true,
+            "source_donnee": "simulation",
+            "simulation": true,
+            "description": "Petit robot de surveillance doté de capteurs (simulation)",
+            "capteurs": [
+                {
+                    "id": "CAP-TEMP",
+                    "nom": "Température",
+                    "type": "temperature",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": "°C",
+                    "horodatage": null,
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-HUM",
+                    "nom": "Humidité",
+                    "type": "humidite",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": "%",
+                    "horodatage": null,
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-IR",
+                    "nom": "Caméra infrarouge",
+                    "type": "camera_infrarouge",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": null,
+                    "horodatage": "2026-12-04T02:05:38",
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-MVT",
+                    "nom": "Détecteur de mouvement",
+                    "type": "detecteur_mouvement",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": null,
+                    "horodatage": "2026-12-04T02:05:38",
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-AIR",
+                    "nom": "Qualité de l'air",
+                    "type": "qualite_air",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": "indice",
+                    "horodatage": null,
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-SON",
+                    "nom": "Niveau sonore",
+                    "type": "niveau_sonore",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": "dB",
+                    "horodatage": null,
+                    "simulation": true
+                }
+            ]
+        },
+        {
+            "id": "ROB-QRX16-SRT-003",
+            "sortie_id": "SRT-003",
+            "type": "qrx16",
+            "nom": "QrX16",
+            "statut": "actif",
+            "etat_communication": "connectee",
+            "seuil_batterie_bas": 25,
+            "seuil_batterie_critique": 10,
+            "ressource_id": "RES-017",
+            "equipement_id": "EQP-036",
+            "derniere_mise_a_jour": "2026-12-04T05:05:31",
+            "position_actuelle": {
+                "latitude": -24.74782029056148,
+                "longitude": 15.3043098566561,
+                "horodatage": "2026-12-04T05:05:31",
+                "fiable": true,
+                "simulation": true
+            },
+            "derniere_position_connue": {
+                "latitude": -24.74782029056148,
+                "longitude": 15.3043098566561,
+                "horodatage": "2026-12-04T05:05:31",
+                "fiable": true,
+                "simulation": true
+            },
+            "notes": "Position simulée près du camp.",
+            "fige": false,
+            "source_donnee": "simulation",
+            "simulation": true,
+            "description": "Robot 4x4 autonome accompagnant l'explorateur (simulation)",
+            "mission_en_cours": "accompagnement",
+            "capacite_chargement_kg": 40
+        },
+        {
+            "id": "ROB-CH2019-SRT-003",
+            "sortie_id": "SRT-003",
+            "type": "ch2019",
+            "nom": "CH2019",
+            "statut": "actif",
+            "etat_communication": "connectee",
+            "seuil_batterie_bas": 25,
+            "seuil_batterie_critique": 10,
+            "ressource_id": "RES-018",
+            "equipement_id": "EQP-037",
+            "derniere_mise_a_jour": "2026-12-04T05:05:31",
+            "position_actuelle": {
+                "latitude": -24.74878244470606,
+                "longitude": 15.301864394606294,
+                "horodatage": "2026-12-04T05:05:31",
+                "fiable": true,
+                "simulation": true
+            },
+            "derniere_position_connue": {
+                "latitude": -24.74878244470606,
+                "longitude": 15.301864394606294,
+                "horodatage": "2026-12-04T05:05:31",
+                "fiable": true,
+                "simulation": true
+            },
+            "notes": "Capteurs de démonstration.",
+            "fige": false,
+            "source_donnee": "simulation",
+            "simulation": true,
+            "description": "Petit robot de surveillance doté de capteurs (simulation)",
+            "capteurs": [
+                {
+                    "id": "CAP-TEMP",
+                    "nom": "Température",
+                    "type": "temperature",
+                    "etat": "actif",
+                    "derniere_valeur": 13.4,
+                    "unite": "°C",
+                    "horodatage": "2026-12-04T05:05:31",
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-HUM",
+                    "nom": "Humidité",
+                    "type": "humidite",
+                    "etat": "actif",
+                    "derniere_valeur": 84.2,
+                    "unite": "%",
+                    "horodatage": "2026-12-04T05:05:31",
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-IR",
+                    "nom": "Caméra infrarouge",
+                    "type": "camera_infrarouge",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": null,
+                    "horodatage": "2026-12-04T02:05:57",
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-MVT",
+                    "nom": "Détecteur de mouvement",
+                    "type": "detecteur_mouvement",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": null,
+                    "horodatage": "2026-12-04T02:05:39",
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-AIR",
+                    "nom": "Qualité de l'air",
+                    "type": "qualite_air",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": "indice",
+                    "horodatage": null,
+                    "simulation": true
+                },
+                {
+                    "id": "CAP-SON",
+                    "nom": "Niveau sonore",
+                    "type": "niveau_sonore",
+                    "etat": "actif",
+                    "derniere_valeur": null,
+                    "unite": "dB",
+                    "horodatage": null,
+                    "simulation": true
+                }
+            ]
+        }
+    ]
+}

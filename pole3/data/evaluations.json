@@ -1,0 +1,46 @@
+{
+    "horodatage": "2026-12-04T02:05:57Z",
+    "evenements_importes": 1,
+    "alertes_avant": 4,
+    "alertes_apres": 4,
+    "explications": [
+        {
+            "alerte_id": "ALT-004",
+            "regle_id": "R-P2-05",
+            "nom": "Détection CH2019",
+            "condition": "Observation de démonstration du CH2019. L'alerte est toujours Critique, même si l'observation est saisie plus bas.",
+            "pourquoi": "La règle R-P2-05 est active pour la source CH2019.",
+            "gravite": "critique",
+            "simulation": true
+        },
+        {
+            "alerte_id": "ALT-002",
+            "regle_id": "R-P2-02",
+            "nom": "Batterie basse",
+            "condition": "Batterie liée à un équipement ou à un robot sous son seuil. Une seule quantité, lue dans la ressource.",
+            "pourquoi": "La règle R-P2-02 est active pour la source ressource:RES-018.",
+            "gravite": "moyenne",
+            "simulation": true
+        },
+        {
+            "alerte_id": "ALT-003",
+            "regle_id": "R-P2-03",
+            "nom": "Équipement indisponible",
+            "condition": "Équipement en panne ou à vérifier, signalé par le module équipements.",
+            "pourquoi": "La règle R-P2-03 est active pour la source equipement:EQP-039.",
+            "gravite": "elevee",
+            "simulation": true
+        },
+        {
+            "alerte_id": "ALT-001",
+            "regle_id": "R-P2-06",
+            "nom": "Environnement",
+            "condition": "Température, humidité ou vent hors des seuils du module environnement.",
+            "pourquoi": "La règle R-P2-06 est active pour la source environnement:vent_kmh.",
+            "gravite": "moyenne",
+            "simulation": true
+        }
+    ],
+    "simulation": true,
+    "schema_version": 1
+}

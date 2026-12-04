@@ -1,0 +1,215 @@
+{
+    "elements": [
+        {
+            "id": "FILE-001",
+            "element_id": "ALT-001",
+            "type_element": "alerte",
+            "charge": {
+                "id": "ALT-001",
+                "titre": "Environnement préoccupant",
+                "message": "Valeur SIMULÉE ou saisie : vent_kmh = 45 (attention).",
+                "gravite": "moyenne",
+                "type": "environnement",
+                "source": "environnement:vent_kmh",
+                "regle_id": "R-P2-06",
+                "evenement_origine_id": "EVT-002",
+                "cle_dedoublonnage": "R-P2-06|environnement:vent_kmh|environnement",
+                "statut": "nouvelle",
+                "horodatage_survenue": "2026-12-04T02:05:37Z",
+                "horodatage_maj": "2026-12-04T02:05:40Z",
+                "occurrences": 1,
+                "derniere_detection": "2026-12-04T02:05:37Z",
+                "action_suggeree": "Vérifier la situation sur place (simulation). Aucun secours réel n'est contacté.",
+                "etat_transmission": "en_attente_envoi",
+                "simulation": true,
+                "resolution_proposee": false,
+                "contexte": {
+                    "evenement_pole2": "environnement_vent_fort",
+                    "position": null,
+                    "quantite": null,
+                    "unite": "km\/h",
+                    "seuil": 40
+                },
+                "historique": [
+                    {
+                        "horodatage": "2026-12-04T02:05:40Z",
+                        "utilisateur": "systeme",
+                        "origine": "fonction_centrale",
+                        "de": null,
+                        "vers": "nouvelle",
+                        "commentaire": "Créée par la fonction centrale.",
+                        "simulation": true
+                    }
+                ],
+                "notes": []
+            },
+            "horodatage_survenue": "2026-12-04T02:05:37Z",
+            "horodatage_mise_en_file": "2026-12-04T02:05:40Z",
+            "horodatage_sync": "2026-12-04T02:05:40Z",
+            "tentatives": 1,
+            "etat_transmission": "synchronise_simulation",
+            "derniere_tentative": "2026-12-04T02:05:40Z",
+            "simulation": true
+        },
+        {
+            "id": "FILE-002",
+            "element_id": "ALT-002",
+            "type_element": "alerte",
+            "charge": {
+                "id": "ALT-002",
+                "titre": "Batterie basse",
+                "message": "Niveau simulé ou saisi de « Batterie CH2019 » : bas.",
+                "gravite": "moyenne",
+                "type": "ressource",
+                "source": "ressource:RES-018",
+                "regle_id": "R-P2-02",
+                "evenement_origine_id": "EVT-003",
+                "cle_dedoublonnage": "R-P2-02|ressource:RES-018|ressource",
+                "statut": "nouvelle",
+                "horodatage_survenue": "2026-12-04T02:05:39Z",
+                "horodatage_maj": "2026-12-04T02:05:40Z",
+                "occurrences": 1,
+                "derniere_detection": "2026-12-04T02:05:39Z",
+                "action_suggeree": "Réduire la consommation (simulation).",
+                "etat_transmission": "en_attente_envoi",
+                "simulation": true,
+                "resolution_proposee": false,
+                "contexte": {
+                    "evenement_pole2": "robot_batterie_basse",
+                    "position": null,
+                    "quantite": 20,
+                    "unite": "%",
+                    "seuil": 25
+                },
+                "historique": [
+                    {
+                        "horodatage": "2026-12-04T02:05:40Z",
+                        "utilisateur": "systeme",
+                        "origine": "fonction_centrale",
+                        "de": null,
+                        "vers": "nouvelle",
+                        "commentaire": "Créée par la fonction centrale.",
+                        "simulation": true
+                    }
+                ],
+                "notes": []
+            },
+            "horodatage_survenue": "2026-12-04T02:05:39Z",
+            "horodatage_mise_en_file": "2026-12-04T02:05:40Z",
+            "horodatage_sync": "2026-12-04T02:05:40Z",
+            "tentatives": 1,
+            "etat_transmission": "synchronise_simulation",
+            "derniere_tentative": "2026-12-04T02:05:40Z",
+            "simulation": true
+        },
+        {
+            "id": "FILE-003",
+            "element_id": "ALT-003",
+            "type_element": "alerte",
+            "charge": {
+                "id": "ALT-003",
+                "titre": "Équipement en panne",
+                "message": "Connecteur simulé hors d'usage. Équipement non critique.",
+                "gravite": "elevee",
+                "type": "urgence",
+                "source": "equipement:EQP-039",
+                "regle_id": "R-P2-03",
+                "evenement_origine_id": "EVT-004",
+                "cle_dedoublonnage": "R-P2-03|equipement:EQP-039|urgence",
+                "statut": "nouvelle",
+                "horodatage_survenue": "2026-12-04T02:05:39Z",
+                "horodatage_maj": "2026-12-04T02:05:40Z",
+                "occurrences": 1,
+                "derniere_detection": "2026-12-04T02:05:39Z",
+                "action_suggeree": "Appliquer la procédure d'urgence affichée (simulation). Aucun secours réel n'est contacté.",
+                "etat_transmission": "en_attente_envoi",
+                "simulation": true,
+                "resolution_proposee": false,
+                "contexte": {
+                    "evenement_pole2": "equipement_en_panne",
+                    "position": null,
+                    "quantite": null,
+                    "unite": null,
+                    "seuil": null
+                },
+                "historique": [
+                    {
+                        "horodatage": "2026-12-04T02:05:40Z",
+                        "utilisateur": "systeme",
+                        "origine": "fonction_centrale",
+                        "de": null,
+                        "vers": "nouvelle",
+                        "commentaire": "Créée par la fonction centrale.",
+                        "simulation": true
+                    }
+                ],
+                "notes": []
+            },
+            "horodatage_survenue": "2026-12-04T02:05:39Z",
+            "horodatage_mise_en_file": "2026-12-04T02:05:40Z",
+            "horodatage_sync": "2026-12-04T02:05:40Z",
+            "tentatives": 1,
+            "etat_transmission": "synchronise_simulation",
+            "derniere_tentative": "2026-12-04T02:05:40Z",
+            "simulation": true
+        },
+        {
+            "id": "FILE-004",
+            "element_id": "ALT-004",
+            "type_element": "alerte",
+            "charge": {
+                "id": "ALT-004",
+                "titre": "Détection environnementale simulée",
+                "message": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle.",
+                "gravite": "critique",
+                "type": "environnement",
+                "source": "CH2019",
+                "regle_id": "R-P2-05",
+                "evenement_origine_id": "EVT-009",
+                "cle_dedoublonnage": "R-P2-05|CH2019|environnement",
+                "statut": "nouvelle",
+                "horodatage_survenue": "2026-12-04T02:05:42Z",
+                "horodatage_maj": "2026-12-04T02:05:57Z",
+                "occurrences": 5,
+                "derniere_detection": "2026-12-04T02:05:57Z",
+                "action_suggeree": "Vérifier la situation sur place (simulation). Aucun secours réel n'est contacté.",
+                "etat_transmission": "synchronise_simulation",
+                "simulation": true,
+                "resolution_proposee": false,
+                "contexte": {
+                    "evenement_pole2": "danger_environnemental_detecte",
+                    "position": {
+                        "latitude": -24.7492,
+                        "longitude": 15.2994,
+                        "horodatage": "2026-12-04T02:05:39",
+                        "fiable": true,
+                        "simulation": true
+                    },
+                    "quantite": null,
+                    "unite": null,
+                    "seuil": null
+                },
+                "historique": [
+                    {
+                        "horodatage": "2026-12-04T02:05:42Z",
+                        "utilisateur": "systeme",
+                        "origine": "fonction_centrale",
+                        "de": null,
+                        "vers": "nouvelle",
+                        "commentaire": "Créée par la fonction centrale.",
+                        "simulation": true
+                    }
+                ],
+                "notes": []
+            },
+            "horodatage_survenue": "2026-12-04T02:05:42Z",
+            "horodatage_mise_en_file": "2026-12-04T02:05:42Z",
+            "horodatage_sync": "2026-12-04T02:05:57Z",
+            "tentatives": 1,
+            "etat_transmission": "synchronise_simulation",
+            "derniere_tentative": "2026-12-04T02:05:57Z",
+            "simulation": true
+        }
+    ],
+    "schema_version": 1
+}

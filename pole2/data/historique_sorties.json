@@ -1,0 +1,871 @@
+{
+    "schema_version": 1,
+    "enregistrements": [
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "creation",
+            "detail": {
+                "objectif": "Sortie terminée (simulation)"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-001",
+                "element": "Trousse de premiers secours",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-002",
+                "element": "Couverture de survie",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-004",
+                "element": "Réserve d'eau suffisante",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-005",
+                "element": "Purificateur d'eau",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-007",
+                "element": "Rations pour la durée prévue",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-008",
+                "element": "Ration de réserve",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-010",
+                "element": "Batteries chargées",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-011",
+                "element": "Batterie de secours",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-013",
+                "element": "Radio testée",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-014",
+                "element": "Canal de contact avec la base défini",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-016",
+                "element": "Itinéraire chargé",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-017",
+                "element": "Point de retour confirmé",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-019",
+                "element": "QrX16 vérifié",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-020",
+                "element": "CH2019 vérifié",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-021",
+                "element": "Batteries des robots chargées",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-022",
+                "element": "Tente ou abri",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-023",
+                "element": "Couteau multifonction",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-024",
+                "element": "Lampe frontale",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "demarrage",
+            "detail": {
+                "date_debut_reelle": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-001",
+            "type": "fin",
+            "detail": {
+                "motif": null,
+                "date_fin_reelle": "2026-12-04T02:05:37"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:37",
+            "sortie_id": "SRT-002",
+            "type": "creation",
+            "detail": {
+                "objectif": "Sortie interrompue (simulation)"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-001",
+                "element": "Trousse de premiers secours",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-002",
+                "element": "Couverture de survie",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-004",
+                "element": "Réserve d'eau suffisante",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-005",
+                "element": "Purificateur d'eau",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-007",
+                "element": "Rations pour la durée prévue",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-008",
+                "element": "Ration de réserve",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-010",
+                "element": "Batteries chargées",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-011",
+                "element": "Batterie de secours",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-014",
+                "element": "Canal de contact avec la base défini",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-016",
+                "element": "Itinéraire chargé",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-017",
+                "element": "Point de retour confirmé",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-019",
+                "element": "QrX16 vérifié",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-020",
+                "element": "CH2019 vérifié",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-021",
+                "element": "Batteries des robots chargées",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-022",
+                "element": "Tente ou abri",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-023",
+                "element": "Couteau multifonction",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:38",
+            "sortie_id": "SRT-002",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-024",
+                "element": "Lampe frontale",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:38"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:39",
+            "sortie_id": "SRT-002",
+            "type": "demarrage",
+            "detail": {
+                "date_debut_reelle": "2026-12-04T02:05:39",
+                "depart_force": true,
+                "justification": "Départ forcé de démonstration : radio non vérifiée.",
+                "controles_ignores": [
+                    {
+                        "id": "CHK-013",
+                        "nom": "Radio testée",
+                        "categorie": "communication",
+                        "obligatoire": true,
+                        "verifie": false,
+                        "note": "Non vérifiée au départ forcé de démonstration.",
+                        "date_verification": null
+                    }
+                ]
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:39",
+            "sortie_id": "SRT-002",
+            "type": "interruption",
+            "detail": {
+                "motif": "Interruption simulée. Aucune situation réelle.",
+                "date_fin_reelle": "2026-12-04T02:05:39"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:39",
+            "sortie_id": "SRT-003",
+            "type": "creation",
+            "detail": {
+                "objectif": "Raid de 4 jours — démonstration"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:39",
+            "sortie_id": "SRT-003",
+            "type": "robot_batterie_basse",
+            "detail": {
+                "evenement_id": "EVT-003",
+                "gravite": "attention",
+                "description": "Niveau simulé ou saisi de « Batterie CH2019 » : bas."
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:39",
+            "sortie_id": "SRT-003",
+            "type": "equipement_en_panne",
+            "detail": {
+                "evenement_id": "EVT-004",
+                "gravite": "attention",
+                "description": "Connecteur simulé hors d'usage. Équipement non critique."
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:39",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-001",
+                "element": "Trousse de premiers secours",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:39"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:39",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-002",
+                "element": "Couverture de survie",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:39"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:39",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-004",
+                "element": "Réserve d'eau suffisante",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:39"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:39",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-005",
+                "element": "Purificateur d'eau",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:39"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:39",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-007",
+                "element": "Rations pour la durée prévue",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:39"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:39",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-008",
+                "element": "Ration de réserve",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:39"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:40",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-010",
+                "element": "Batteries chargées",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:40"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:40",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-011",
+                "element": "Batterie de secours",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:40"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:40",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-013",
+                "element": "Radio testée",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:40"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:40",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-014",
+                "element": "Canal de contact avec la base défini",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:40"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:40",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-016",
+                "element": "Itinéraire chargé",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:40"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:40",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-017",
+                "element": "Point de retour confirmé",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:40"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:40",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-019",
+                "element": "QrX16 vérifié",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:40"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:40",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-020",
+                "element": "CH2019 vérifié",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:40"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:40",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-021",
+                "element": "Batteries des robots chargées",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:40"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:40",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-022",
+                "element": "Tente ou abri",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:40"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:40",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-023",
+                "element": "Couteau multifonction",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:40"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:40",
+            "sortie_id": "SRT-003",
+            "type": "checklist_modifiee",
+            "detail": {
+                "element_id": "CHK-024",
+                "element": "Lampe frontale",
+                "nouvel_etat": "verifie",
+                "horodatage": "2026-12-04T02:05:40"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:40",
+            "sortie_id": "SRT-003",
+            "type": "demarrage",
+            "detail": {
+                "date_debut_reelle": "2026-12-04T02:05:40"
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:42",
+            "sortie_id": "SRT-003",
+            "type": "danger_environnemental_detecte",
+            "detail": {
+                "evenement_id": "EVT-005",
+                "gravite": "attention",
+                "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle."
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:55",
+            "sortie_id": "SRT-003",
+            "type": "danger_environnemental_detecte",
+            "detail": {
+                "evenement_id": "EVT-006",
+                "gravite": "attention",
+                "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle."
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:56",
+            "sortie_id": "SRT-003",
+            "type": "danger_environnemental_detecte",
+            "detail": {
+                "evenement_id": "EVT-007",
+                "gravite": "attention",
+                "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle."
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:57",
+            "sortie_id": "SRT-003",
+            "type": "danger_environnemental_detecte",
+            "detail": {
+                "evenement_id": "EVT-008",
+                "gravite": "attention",
+                "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle."
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T02:05:57",
+            "sortie_id": "SRT-003",
+            "type": "danger_environnemental_detecte",
+            "detail": {
+                "evenement_id": "EVT-009",
+                "gravite": "attention",
+                "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle."
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T04:39:05",
+            "sortie_id": "SRT-003",
+            "type": "environnement_retour_normal",
+            "detail": {
+                "evenement_id": "EVT-011",
+                "gravite": "info",
+                "description": "Valeur SIMULÉE ou saisie : humidite_pourcent = 83.2 (normal)."
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T04:39:05",
+            "sortie_id": "SRT-003",
+            "type": "environnement_retour_normal",
+            "detail": {
+                "evenement_id": "EVT-012",
+                "gravite": "info",
+                "description": "Valeur SIMULÉE ou saisie : vent_kmh = 20.2 (normal)."
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T04:40:00",
+            "sortie_id": "SRT-003",
+            "type": "environnement_humidite_haute",
+            "detail": {
+                "evenement_id": "EVT-014",
+                "gravite": "attention",
+                "description": "Valeur SIMULÉE ou saisie : humidite_pourcent = 85.2 (attention)."
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T04:42:51",
+            "sortie_id": "SRT-003",
+            "type": "environnement_retour_normal",
+            "detail": {
+                "evenement_id": "EVT-015",
+                "gravite": "info",
+                "description": "Valeur SIMULÉE ou saisie : humidite_pourcent = 81.8 (normal)."
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T04:56:27",
+            "sortie_id": "SRT-003",
+            "type": "environnement_humidite_haute",
+            "detail": {
+                "evenement_id": "EVT-016",
+                "gravite": "attention",
+                "description": "Valeur SIMULÉE ou saisie : humidite_pourcent = 85.5 (attention)."
+            },
+            "simulation": true
+        },
+        {
+            "horodatage": "2026-12-04T04:59:30",
+            "sortie_id": "SRT-003",
+            "type": "environnement_retour_normal",
+            "detail": {
+                "evenement_id": "EVT-017",
+                "gravite": "info",
+                "description": "Valeur SIMULÉE ou saisie : humidite_pourcent = 82.9 (normal)."
+            },
+            "simulation": true
+        }
+    ]
+}

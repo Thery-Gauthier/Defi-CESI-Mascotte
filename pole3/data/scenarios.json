@@ -1,0 +1,35 @@
+{
+    "journal": [
+        {
+            "id": "serpent",
+            "horodatage": "2026-12-04T02:05:42Z",
+            "reussi": true,
+            "ecarts": []
+        },
+        {
+            "id": "serpent",
+            "horodatage": "2026-12-04T02:05:55Z",
+            "reussi": true,
+            "ecarts": []
+        },
+        {
+            "id": "serpent",
+            "horodatage": "2026-12-04T02:05:56Z",
+            "reussi": true,
+            "ecarts": []
+        },
+        {
+            "id": "serpent",
+            "horodatage": "2026-12-04T02:05:57Z",
+            "reussi": true,
+            "ecarts": []
+        },
+        {
+            "id": "serpent",
+            "horodatage": "2026-12-04T02:05:57Z",
+            "reussi": true,
+            "ecarts": []
+        }
+    ],
+    "schema_version": 1
+}

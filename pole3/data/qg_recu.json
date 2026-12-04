@@ -1,0 +1,714 @@
+{
+    "alertes": [
+        {
+            "id": "ALT-001",
+            "titre": "Environnement préoccupant",
+            "message": "Valeur SIMULÉE ou saisie : vent_kmh = 45 (attention).",
+            "gravite": "moyenne",
+            "type": "environnement",
+            "source": "environnement:vent_kmh",
+            "regle_id": "R-P2-06",
+            "evenement_origine_id": "EVT-002",
+            "cle_dedoublonnage": "R-P2-06|environnement:vent_kmh|environnement",
+            "statut": "nouvelle",
+            "horodatage_survenue": "2026-12-04T02:05:37Z",
+            "horodatage_maj": "2026-12-04T02:05:40Z",
+            "occurrences": 1,
+            "derniere_detection": "2026-12-04T02:05:37Z",
+            "action_suggeree": "Vérifier la situation sur place (simulation). Aucun secours réel n'est contacté.",
+            "etat_transmission": "en_attente_envoi",
+            "simulation": true,
+            "resolution_proposee": false,
+            "contexte": {
+                "evenement_pole2": "environnement_vent_fort",
+                "position": null,
+                "quantite": null,
+                "unite": "km\/h",
+                "seuil": 40
+            },
+            "historique": [
+                {
+                    "horodatage": "2026-12-04T02:05:40Z",
+                    "utilisateur": "systeme",
+                    "origine": "fonction_centrale",
+                    "de": null,
+                    "vers": "nouvelle",
+                    "commentaire": "Créée par la fonction centrale.",
+                    "simulation": true
+                }
+            ],
+            "notes": []
+        },
+        {
+            "id": "ALT-002",
+            "titre": "Batterie basse",
+            "message": "Niveau simulé ou saisi de « Batterie CH2019 » : bas.",
+            "gravite": "moyenne",
+            "type": "ressource",
+            "source": "ressource:RES-018",
+            "regle_id": "R-P2-02",
+            "evenement_origine_id": "EVT-003",
+            "cle_dedoublonnage": "R-P2-02|ressource:RES-018|ressource",
+            "statut": "nouvelle",
+            "horodatage_survenue": "2026-12-04T02:05:39Z",
+            "horodatage_maj": "2026-12-04T02:05:40Z",
+            "occurrences": 1,
+            "derniere_detection": "2026-12-04T02:05:39Z",
+            "action_suggeree": "Réduire la consommation (simulation).",
+            "etat_transmission": "en_attente_envoi",
+            "simulation": true,
+            "resolution_proposee": false,
+            "contexte": {
+                "evenement_pole2": "robot_batterie_basse",
+                "position": null,
+                "quantite": 20,
+                "unite": "%",
+                "seuil": 25
+            },
+            "historique": [
+                {
+                    "horodatage": "2026-12-04T02:05:40Z",
+                    "utilisateur": "systeme",
+                    "origine": "fonction_centrale",
+                    "de": null,
+                    "vers": "nouvelle",
+                    "commentaire": "Créée par la fonction centrale.",
+                    "simulation": true
+                }
+            ],
+            "notes": []
+        },
+        {
+            "id": "ALT-003",
+            "titre": "Équipement en panne",
+            "message": "Connecteur simulé hors d'usage. Équipement non critique.",
+            "gravite": "elevee",
+            "type": "urgence",
+            "source": "equipement:EQP-039",
+            "regle_id": "R-P2-03",
+            "evenement_origine_id": "EVT-004",
+            "cle_dedoublonnage": "R-P2-03|equipement:EQP-039|urgence",
+            "statut": "nouvelle",
+            "horodatage_survenue": "2026-12-04T02:05:39Z",
+            "horodatage_maj": "2026-12-04T02:05:40Z",
+            "occurrences": 1,
+            "derniere_detection": "2026-12-04T02:05:39Z",
+            "action_suggeree": "Appliquer la procédure d'urgence affichée (simulation). Aucun secours réel n'est contacté.",
+            "etat_transmission": "en_attente_envoi",
+            "simulation": true,
+            "resolution_proposee": false,
+            "contexte": {
+                "evenement_pole2": "equipement_en_panne",
+                "position": null,
+                "quantite": null,
+                "unite": null,
+                "seuil": null
+            },
+            "historique": [
+                {
+                    "horodatage": "2026-12-04T02:05:40Z",
+                    "utilisateur": "systeme",
+                    "origine": "fonction_centrale",
+                    "de": null,
+                    "vers": "nouvelle",
+                    "commentaire": "Créée par la fonction centrale.",
+                    "simulation": true
+                }
+            ],
+            "notes": []
+        },
+        {
+            "id": "ALT-004",
+            "titre": "Détection environnementale simulée",
+            "message": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle.",
+            "gravite": "critique",
+            "type": "environnement",
+            "source": "CH2019",
+            "regle_id": "R-P2-05",
+            "evenement_origine_id": "EVT-009",
+            "cle_dedoublonnage": "R-P2-05|CH2019|environnement",
+            "statut": "nouvelle",
+            "horodatage_survenue": "2026-12-04T02:05:42Z",
+            "horodatage_maj": "2026-12-04T02:05:57Z",
+            "occurrences": 5,
+            "derniere_detection": "2026-12-04T02:05:57Z",
+            "action_suggeree": "Vérifier la situation sur place (simulation). Aucun secours réel n'est contacté.",
+            "etat_transmission": "synchronise_simulation",
+            "simulation": true,
+            "resolution_proposee": false,
+            "contexte": {
+                "evenement_pole2": "danger_environnemental_detecte",
+                "position": {
+                    "latitude": -24.7492,
+                    "longitude": 15.2994,
+                    "horodatage": "2026-12-04T02:05:39",
+                    "fiable": true,
+                    "simulation": true
+                },
+                "quantite": null,
+                "unite": null,
+                "seuil": null
+            },
+            "historique": [
+                {
+                    "horodatage": "2026-12-04T02:05:42Z",
+                    "utilisateur": "systeme",
+                    "origine": "fonction_centrale",
+                    "de": null,
+                    "vers": "nouvelle",
+                    "commentaire": "Créée par la fonction centrale.",
+                    "simulation": true
+                }
+            ],
+            "notes": []
+        }
+    ],
+    "chronologie": [
+        {
+            "id": "CHR-ALT-004-bacaa118",
+            "alerte_id": "ALT-004",
+            "horodatage_survenue": "2026-12-04T02:05:42Z",
+            "horodatage_reception": "2026-12-04T02:05:42Z",
+            "type": "environnement",
+            "source": "CH2019",
+            "description": "Détection environnementale simulée",
+            "gravite": "critique",
+            "statut": "nouvelle",
+            "recu_avec_retard": false,
+            "simulation": true
+        },
+        {
+            "id": "CHR-ALT-004-4cbbc50d",
+            "alerte_id": "ALT-004",
+            "horodatage_survenue": "2026-12-04T02:05:42Z",
+            "horodatage_reception": "2026-12-04T02:05:55Z",
+            "type": "environnement",
+            "source": "CH2019",
+            "description": "Détection environnementale simulée",
+            "gravite": "critique",
+            "statut": "nouvelle",
+            "recu_avec_retard": true,
+            "simulation": true
+        },
+        {
+            "id": "CHR-ALT-004-7b54fb4e",
+            "alerte_id": "ALT-004",
+            "horodatage_survenue": "2026-12-04T02:05:42Z",
+            "horodatage_reception": "2026-12-04T02:05:56Z",
+            "type": "environnement",
+            "source": "CH2019",
+            "description": "Détection environnementale simulée",
+            "gravite": "critique",
+            "statut": "nouvelle",
+            "recu_avec_retard": true,
+            "simulation": true
+        },
+        {
+            "id": "CHR-ALT-004-4f78162c",
+            "alerte_id": "ALT-004",
+            "horodatage_survenue": "2026-12-04T02:05:42Z",
+            "horodatage_reception": "2026-12-04T02:05:57Z",
+            "type": "environnement",
+            "source": "CH2019",
+            "description": "Détection environnementale simulée",
+            "gravite": "critique",
+            "statut": "nouvelle",
+            "recu_avec_retard": true,
+            "simulation": true
+        },
+        {
+            "id": "CHR-ALT-004-a7277948",
+            "alerte_id": "ALT-004",
+            "horodatage_survenue": "2026-12-04T02:05:42Z",
+            "horodatage_reception": "2026-12-04T02:05:57Z",
+            "type": "environnement",
+            "source": "CH2019",
+            "description": "Détection environnementale simulée",
+            "gravite": "critique",
+            "statut": "nouvelle",
+            "recu_avec_retard": true,
+            "simulation": true
+        },
+        {
+            "id": "CHR-ALT-002-c0367f35",
+            "alerte_id": "ALT-002",
+            "horodatage_survenue": "2026-12-04T02:05:39Z",
+            "horodatage_reception": "2026-12-04T02:05:40Z",
+            "type": "ressource",
+            "source": "ressource:RES-018",
+            "description": "Batterie basse",
+            "gravite": "moyenne",
+            "statut": "nouvelle",
+            "recu_avec_retard": true,
+            "simulation": true
+        },
+        {
+            "id": "CHR-ALT-003-c0367f35",
+            "alerte_id": "ALT-003",
+            "horodatage_survenue": "2026-12-04T02:05:39Z",
+            "horodatage_reception": "2026-12-04T02:05:40Z",
+            "type": "urgence",
+            "source": "equipement:EQP-039",
+            "description": "Équipement en panne",
+            "gravite": "elevee",
+            "statut": "nouvelle",
+            "recu_avec_retard": true,
+            "simulation": true
+        },
+        {
+            "id": "CHR-ALT-001-52349b98",
+            "alerte_id": "ALT-001",
+            "horodatage_survenue": "2026-12-04T02:05:37Z",
+            "horodatage_reception": "2026-12-04T02:05:40Z",
+            "type": "environnement",
+            "source": "environnement:vent_kmh",
+            "description": "Environnement préoccupant",
+            "gravite": "moyenne",
+            "statut": "nouvelle",
+            "recu_avec_retard": true,
+            "simulation": true
+        }
+    ],
+    "instantane": {
+        "simulation": true,
+        "position": {
+            "latitude": -24.7496,
+            "longitude": 15.300400000000002,
+            "horodatage": "2026-12-04T02:05:40Z",
+            "simulation": true,
+            "etat": "recente"
+        },
+        "derniere_confirmation": "2026-12-04T02:05:40Z",
+        "connexion": "connecte",
+        "ressources": {
+            "sortie_id": "SRT-003",
+            "ressources": [
+                {
+                    "id": "RES-013",
+                    "sortie_id": "SRT-003",
+                    "nom": "Eau potable",
+                    "type": "eau",
+                    "quantite_actuelle": 8,
+                    "unite": "L",
+                    "capacite_max": 10,
+                    "seuil_bas": 3,
+                    "seuil_critique": 1.5,
+                    "consommation_horaire_estimee": null,
+                    "source_donnee": "simulation",
+                    "derniere_mise_a_jour": "2026-12-04T01:05:39",
+                    "niveau_alerte": "normal",
+                    "gelee": false,
+                    "simulation": true,
+                    "autonomie": {
+                        "calculable": true,
+                        "autonomie_heures": 12,
+                        "hypotheses": [
+                            "Consommation moyenne observée : 0,7 L\/h sur 3,0 h",
+                            "Estimation simple, consommation supposée constante"
+                        ],
+                        "raison_non_calculable": null
+                    }
+                },
+                {
+                    "id": "RES-014",
+                    "sortie_id": "SRT-003",
+                    "nom": "Rations",
+                    "type": "nourriture",
+                    "quantite_actuelle": 8,
+                    "unite": "rations",
+                    "capacite_max": 12,
+                    "seuil_bas": 3,
+                    "seuil_critique": 1,
+                    "consommation_horaire_estimee": null,
+                    "source_donnee": "simulation",
+                    "derniere_mise_a_jour": "2026-12-04T02:05:39",
+                    "niveau_alerte": "normal",
+                    "gelee": false,
+                    "simulation": true,
+                    "autonomie": {
+                        "calculable": false,
+                        "autonomie_heures": null,
+                        "hypotheses": [],
+                        "raison_non_calculable": "Autonomie non calculable : données insuffisantes."
+                    }
+                },
+                {
+                    "id": "RES-015",
+                    "sortie_id": "SRT-003",
+                    "nom": "Énergie du camp",
+                    "type": "energie",
+                    "quantite_actuelle": 500,
+                    "unite": "Wh",
+                    "capacite_max": 800,
+                    "seuil_bas": 150,
+                    "seuil_critique": 50,
+                    "consommation_horaire_estimee": 20,
+                    "source_donnee": "simulation",
+                    "derniere_mise_a_jour": "2026-12-04T02:05:39",
+                    "niveau_alerte": "normal",
+                    "gelee": false,
+                    "simulation": true,
+                    "autonomie": {
+                        "calculable": true,
+                        "autonomie_heures": 25,
+                        "hypotheses": [
+                            "Consommation horaire estimée saisie : 20,0 Wh\/h",
+                            "Estimation simple, consommation supposée constante"
+                        ],
+                        "raison_non_calculable": null
+                    }
+                },
+                {
+                    "id": "RES-016",
+                    "sortie_id": "SRT-003",
+                    "nom": "Batterie radio",
+                    "type": "batterie",
+                    "quantite_actuelle": 45,
+                    "unite": "%",
+                    "capacite_max": 100,
+                    "seuil_bas": 30,
+                    "seuil_critique": 15,
+                    "consommation_horaire_estimee": null,
+                    "source_donnee": "simulation",
+                    "derniere_mise_a_jour": "2026-12-04T02:05:39",
+                    "niveau_alerte": "normal",
+                    "gelee": false,
+                    "simulation": true,
+                    "autonomie": {
+                        "calculable": false,
+                        "autonomie_heures": null,
+                        "hypotheses": [],
+                        "raison_non_calculable": "Autonomie non calculable : données insuffisantes."
+                    }
+                },
+                {
+                    "id": "RES-017",
+                    "sortie_id": "SRT-003",
+                    "nom": "Batterie QrX16",
+                    "type": "batterie",
+                    "quantite_actuelle": 70,
+                    "unite": "%",
+                    "capacite_max": 100,
+                    "seuil_bas": 25,
+                    "seuil_critique": 10,
+                    "consommation_horaire_estimee": null,
+                    "source_donnee": "simulation",
+                    "derniere_mise_a_jour": "2026-12-04T02:05:39",
+                    "niveau_alerte": "normal",
+                    "gelee": false,
+                    "simulation": true,
+                    "autonomie": {
+                        "calculable": false,
+                        "autonomie_heures": null,
+                        "hypotheses": [],
+                        "raison_non_calculable": "Autonomie non calculable : données insuffisantes."
+                    }
+                },
+                {
+                    "id": "RES-018",
+                    "sortie_id": "SRT-003",
+                    "nom": "Batterie CH2019",
+                    "type": "batterie",
+                    "quantite_actuelle": 20,
+                    "unite": "%",
+                    "capacite_max": 100,
+                    "seuil_bas": 25,
+                    "seuil_critique": 10,
+                    "consommation_horaire_estimee": null,
+                    "source_donnee": "simulation",
+                    "derniere_mise_a_jour": "2026-12-04T02:05:39",
+                    "niveau_alerte": "bas",
+                    "gelee": false,
+                    "simulation": true,
+                    "autonomie": {
+                        "calculable": false,
+                        "autonomie_heures": null,
+                        "hypotheses": [],
+                        "raison_non_calculable": "Autonomie non calculable : données insuffisantes."
+                    }
+                }
+            ],
+            "autonomie_globale": {
+                "calculable": true,
+                "autonomie_heures": 12,
+                "ressource_limitante": "RES-013",
+                "non_calculables": [
+                    {
+                        "id": "RES-014",
+                        "nom": "Rations",
+                        "raison": "Autonomie non calculable : données insuffisantes."
+                    }
+                ]
+            },
+            "simulation": true
+        },
+        "robots": {
+            "sortie_id": "SRT-003",
+            "robots": [
+                {
+                    "id": "ROB-QRX16-SRT-003",
+                    "sortie_id": "SRT-003",
+                    "type": "qrx16",
+                    "nom": "QrX16",
+                    "statut": "actif",
+                    "disponibilite": "disponible",
+                    "raisons_disponibilite": [],
+                    "etat_communication": "connectee",
+                    "niveau_batterie_pourcent": 70,
+                    "niveau_alerte_batterie": "normal",
+                    "ressource_id": "RES-017",
+                    "equipement_id": "EQP-036",
+                    "position": {
+                        "latitude": -24.748,
+                        "longitude": 15.302,
+                        "horodatage": "2026-12-04T02:05:39",
+                        "fiable": true,
+                        "simulation": true
+                    },
+                    "position_actuelle": {
+                        "latitude": -24.748,
+                        "longitude": 15.302,
+                        "horodatage": "2026-12-04T02:05:39",
+                        "fiable": true,
+                        "simulation": true
+                    },
+                    "derniere_position_connue": {
+                        "latitude": -24.748,
+                        "longitude": 15.302,
+                        "horodatage": "2026-12-04T02:05:39",
+                        "fiable": true,
+                        "simulation": true
+                    },
+                    "derniere_mise_a_jour": "2026-12-04T02:05:39",
+                    "notes": "Position simulée près du camp.",
+                    "fige": false,
+                    "source_donnee": "simulation",
+                    "simulation": true,
+                    "description": "Robot 4x4 autonome accompagnant l'explorateur (simulation)",
+                    "mission_en_cours": "accompagnement",
+                    "capacite_chargement_kg": 40,
+                    "distance_au_camp_metres": 300
+                },
+                {
+                    "id": "ROB-CH2019-SRT-003",
+                    "sortie_id": "SRT-003",
+                    "type": "ch2019",
+                    "nom": "CH2019",
+                    "statut": "actif",
+                    "disponibilite": "disponible",
+                    "raisons_disponibilite": [],
+                    "etat_communication": "connectee",
+                    "niveau_batterie_pourcent": 20,
+                    "niveau_alerte_batterie": "bas",
+                    "ressource_id": "RES-018",
+                    "equipement_id": "EQP-037",
+                    "position": {
+                        "latitude": -24.7492,
+                        "longitude": 15.2994,
+                        "horodatage": "2026-12-04T02:05:39",
+                        "fiable": true,
+                        "simulation": true
+                    },
+                    "position_actuelle": {
+                        "latitude": -24.7492,
+                        "longitude": 15.2994,
+                        "horodatage": "2026-12-04T02:05:39",
+                        "fiable": true,
+                        "simulation": true
+                    },
+                    "derniere_position_connue": {
+                        "latitude": -24.7492,
+                        "longitude": 15.2994,
+                        "horodatage": "2026-12-04T02:05:39",
+                        "fiable": true,
+                        "simulation": true
+                    },
+                    "derniere_mise_a_jour": "2026-12-04T02:05:39",
+                    "notes": "Capteurs de démonstration.",
+                    "fige": false,
+                    "source_donnee": "simulation",
+                    "simulation": true,
+                    "description": "Petit robot de surveillance doté de capteurs (simulation)",
+                    "capteurs": [
+                        {
+                            "id": "CAP-TEMP",
+                            "nom": "Température",
+                            "type": "temperature",
+                            "etat": "actif",
+                            "derniere_valeur": 12.3,
+                            "unite": "°C",
+                            "horodatage": "2026-12-04T02:05:36",
+                            "simulation": true,
+                            "origine": "releve_environnement_simule"
+                        },
+                        {
+                            "id": "CAP-HUM",
+                            "nom": "Humidité",
+                            "type": "humidite",
+                            "etat": "actif",
+                            "derniere_valeur": 85.5,
+                            "unite": "%",
+                            "horodatage": "2026-12-04T02:05:36",
+                            "simulation": true,
+                            "origine": "releve_environnement_simule"
+                        },
+                        {
+                            "id": "CAP-IR",
+                            "nom": "Caméra infrarouge",
+                            "type": "camera_infrarouge",
+                            "etat": "actif",
+                            "derniere_valeur": null,
+                            "unite": null,
+                            "horodatage": "2026-12-04T02:05:57",
+                            "simulation": true
+                        },
+                        {
+                            "id": "CAP-MVT",
+                            "nom": "Détecteur de mouvement",
+                            "type": "detecteur_mouvement",
+                            "etat": "actif",
+                            "derniere_valeur": null,
+                            "unite": null,
+                            "horodatage": "2026-12-04T02:05:39",
+                            "simulation": true
+                        },
+                        {
+                            "id": "CAP-AIR",
+                            "nom": "Qualité de l'air",
+                            "type": "qualite_air",
+                            "etat": "actif",
+                            "derniere_valeur": 47,
+                            "unite": "indice",
+                            "horodatage": "2026-12-04T02:05:57",
+                            "simulation": true,
+                            "origine": "genererValeurSimulee"
+                        },
+                        {
+                            "id": "CAP-SON",
+                            "nom": "Niveau sonore",
+                            "type": "niveau_sonore",
+                            "etat": "actif",
+                            "derniere_valeur": 32.3,
+                            "unite": "dB",
+                            "horodatage": "2026-12-04T02:05:57",
+                            "simulation": true,
+                            "origine": "genererValeurSimulee"
+                        }
+                    ],
+                    "dernieres_observations": [
+                        {
+                            "id": "OBS-007",
+                            "robot_id": "ROB-CH2019-SRT-003",
+                            "horodatage": "2026-12-04T02:05:57",
+                            "type": "danger_detecte",
+                            "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle.",
+                            "capteur_id": "camera_infrarouge",
+                            "gravite": "attention",
+                            "simulation": true
+                        },
+                        {
+                            "id": "OBS-008",
+                            "robot_id": "ROB-CH2019-SRT-003",
+                            "horodatage": "2026-12-04T02:05:57",
+                            "type": "danger_detecte",
+                            "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle.",
+                            "capteur_id": "camera_infrarouge",
+                            "gravite": "attention",
+                            "simulation": true
+                        },
+                        {
+                            "id": "OBS-006",
+                            "robot_id": "ROB-CH2019-SRT-003",
+                            "horodatage": "2026-12-04T02:05:56",
+                            "type": "danger_detecte",
+                            "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle.",
+                            "capteur_id": "camera_infrarouge",
+                            "gravite": "attention",
+                            "simulation": true
+                        },
+                        {
+                            "id": "OBS-005",
+                            "robot_id": "ROB-CH2019-SRT-003",
+                            "horodatage": "2026-12-04T02:05:55",
+                            "type": "danger_detecte",
+                            "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle.",
+                            "capteur_id": "camera_infrarouge",
+                            "gravite": "attention",
+                            "simulation": true
+                        },
+                        {
+                            "id": "OBS-004",
+                            "robot_id": "ROB-CH2019-SRT-003",
+                            "horodatage": "2026-12-04T02:05:42",
+                            "type": "danger_detecte",
+                            "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle.",
+                            "capteur_id": "camera_infrarouge",
+                            "gravite": "attention",
+                            "simulation": true
+                        },
+                        {
+                            "id": "OBS-003",
+                            "robot_id": "ROB-CH2019-SRT-003",
+                            "horodatage": "2026-12-04T02:05:39",
+                            "type": "mesure",
+                            "description": "Observation simulée initiale : aucun danger de démonstration.",
+                            "capteur_id": "temperature",
+                            "gravite": "info",
+                            "simulation": true
+                        }
+                    ]
+                }
+            ],
+            "simulation": true
+        },
+        "physiologie": [
+            {
+                "mesure": "rythme_cardiaque",
+                "valeur": 72,
+                "unite": "bpm",
+                "etat": "recente",
+                "horodatage": "2026-12-04T02:05:40Z",
+                "simulation": true,
+                "mention": "Donnée fictive de démonstration."
+            },
+            {
+                "mesure": "temperature_corporelle",
+                "valeur": 36.7,
+                "unite": "°C",
+                "etat": "recente",
+                "horodatage": "2026-12-04T02:05:40Z",
+                "simulation": true,
+                "mention": "Donnée fictive de démonstration."
+            },
+            {
+                "mesure": "activite",
+                "valeur": 42,
+                "unite": "pas\/min",
+                "etat": "recente",
+                "horodatage": "2026-12-04T02:05:40Z",
+                "simulation": true,
+                "mention": "Donnée fictive de démonstration."
+            },
+            {
+                "mesure": "hydratation",
+                "valeur": 76,
+                "unite": "%",
+                "etat": "recente",
+                "horodatage": "2026-12-04T02:05:40Z",
+                "simulation": true,
+                "mention": "Donnée fictive de démonstration."
+            },
+            {
+                "mesure": "fatigue",
+                "valeur": 2.8,
+                "unite": "%",
+                "etat": "recente",
+                "horodatage": "2026-12-04T02:05:40Z",
+                "simulation": true,
+                "mention": "Donnée fictive de démonstration."
+            }
+        ],
+        "horodatage": "2026-12-04T02:05:57Z"
+    },
+    "schema_version": 1
+}

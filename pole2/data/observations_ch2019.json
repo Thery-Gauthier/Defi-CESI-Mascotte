@@ -1,0 +1,85 @@
+{
+    "schema_version": 1,
+    "enregistrements": [
+        {
+            "id": "OBS-001",
+            "robot_id": "ROB-CH2019-SRT-001",
+            "horodatage": "2026-12-04T02:05:37",
+            "type": "mesure",
+            "description": "Observation simulée initiale : aucun danger de démonstration.",
+            "capteur_id": "temperature",
+            "gravite": "info",
+            "simulation": true
+        },
+        {
+            "id": "OBS-002",
+            "robot_id": "ROB-CH2019-SRT-002",
+            "horodatage": "2026-12-04T02:05:38",
+            "type": "mesure",
+            "description": "Observation simulée initiale : aucun danger de démonstration.",
+            "capteur_id": "temperature",
+            "gravite": "info",
+            "simulation": true
+        },
+        {
+            "id": "OBS-003",
+            "robot_id": "ROB-CH2019-SRT-003",
+            "horodatage": "2026-12-04T02:05:39",
+            "type": "mesure",
+            "description": "Observation simulée initiale : aucun danger de démonstration.",
+            "capteur_id": "temperature",
+            "gravite": "info",
+            "simulation": true
+        },
+        {
+            "id": "OBS-004",
+            "robot_id": "ROB-CH2019-SRT-003",
+            "horodatage": "2026-12-04T02:05:42",
+            "type": "danger_detecte",
+            "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle.",
+            "capteur_id": "camera_infrarouge",
+            "gravite": "attention",
+            "simulation": true
+        },
+        {
+            "id": "OBS-005",
+            "robot_id": "ROB-CH2019-SRT-003",
+            "horodatage": "2026-12-04T02:05:55",
+            "type": "danger_detecte",
+            "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle.",
+            "capteur_id": "camera_infrarouge",
+            "gravite": "attention",
+            "simulation": true
+        },
+        {
+            "id": "OBS-006",
+            "robot_id": "ROB-CH2019-SRT-003",
+            "horodatage": "2026-12-04T02:05:56",
+            "type": "danger_detecte",
+            "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle.",
+            "capteur_id": "camera_infrarouge",
+            "gravite": "attention",
+            "simulation": true
+        },
+        {
+            "id": "OBS-007",
+            "robot_id": "ROB-CH2019-SRT-003",
+            "horodatage": "2026-12-04T02:05:57",
+            "type": "danger_detecte",
+            "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle.",
+            "capteur_id": "camera_infrarouge",
+            "gravite": "attention",
+            "simulation": true
+        },
+        {
+            "id": "OBS-008",
+            "robot_id": "ROB-CH2019-SRT-003",
+            "horodatage": "2026-12-04T02:05:57",
+            "type": "danger_detecte",
+            "description": "Détection de DÉMONSTRATION : Serpent signalé. Aucune détection réelle.",
+            "capteur_id": "camera_infrarouge",
+            "gravite": "attention",
+            "simulation": true
+        }
+    ]
+}

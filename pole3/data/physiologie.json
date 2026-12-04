@@ -1,0 +1,908 @@
+{
+    "points": [
+        {
+            "id": "MES-001",
+            "mesure": "rythme_cardiaque",
+            "valeur": 72,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T02:05:40Z",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-002",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T02:05:40Z",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-003",
+            "mesure": "activite",
+            "valeur": 42,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T02:05:40Z",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-004",
+            "mesure": "hydratation",
+            "valeur": 76,
+            "unite": "%",
+            "horodatage": "2026-12-04T02:05:40Z",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-005",
+            "mesure": "fatigue",
+            "valeur": 2.8,
+            "unite": "%",
+            "horodatage": "2026-12-04T02:05:40Z",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-006",
+            "mesure": "rythme_cardiaque",
+            "valeur": 73.1,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T04:40:00",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-007",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T04:40:00",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-008",
+            "mesure": "hydratation",
+            "valeur": 75.9,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:40:00",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-009",
+            "mesure": "activite",
+            "valeur": 42.3,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T04:40:00",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-010",
+            "mesure": "fatigue",
+            "valeur": 3.6,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:40:00",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-011",
+            "mesure": "rythme_cardiaque",
+            "valeur": 73.3,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T04:40:46",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-012",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T04:40:46",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-013",
+            "mesure": "hydratation",
+            "valeur": 75.7,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:40:46",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-014",
+            "mesure": "activite",
+            "valeur": 42.8,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T04:40:46",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-015",
+            "mesure": "fatigue",
+            "valeur": 3.8,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:40:46",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-016",
+            "mesure": "rythme_cardiaque",
+            "valeur": 71.7,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T04:42:51",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-017",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T04:42:51",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-018",
+            "mesure": "hydratation",
+            "valeur": 75.6,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:42:51",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-019",
+            "mesure": "activite",
+            "valeur": 42.8,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T04:42:51",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-020",
+            "mesure": "fatigue",
+            "valeur": 2.8,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:42:51",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-021",
+            "mesure": "rythme_cardiaque",
+            "valeur": 70.8,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T04:43:50",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-022",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T04:43:50",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-023",
+            "mesure": "hydratation",
+            "valeur": 75.8,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:43:50",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-024",
+            "mesure": "activite",
+            "valeur": 42.3,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T04:43:50",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-025",
+            "mesure": "fatigue",
+            "valeur": 2.1,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:43:50",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-026",
+            "mesure": "rythme_cardiaque",
+            "valeur": 71.4,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T04:45:06",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-027",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T04:45:06",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-028",
+            "mesure": "hydratation",
+            "valeur": 76.1,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:45:06",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-029",
+            "mesure": "activite",
+            "valeur": 41.7,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T04:45:06",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-030",
+            "mesure": "fatigue",
+            "valeur": 2.4,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:45:06",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-031",
+            "mesure": "rythme_cardiaque",
+            "valeur": 72.5,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T04:47:32",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-032",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T04:47:32",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-033",
+            "mesure": "hydratation",
+            "valeur": 75.9,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:47:32",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-034",
+            "mesure": "activite",
+            "valeur": 42.1,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T04:47:32",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-035",
+            "mesure": "fatigue",
+            "valeur": 3.2,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:47:32",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-036",
+            "mesure": "rythme_cardiaque",
+            "valeur": 72.6,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T04:48:17",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-037",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T04:48:17",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-038",
+            "mesure": "hydratation",
+            "valeur": 75.6,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:48:17",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-039",
+            "mesure": "activite",
+            "valeur": 42.7,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T04:48:17",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-040",
+            "mesure": "fatigue",
+            "valeur": 3.4,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:48:17",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-041",
+            "mesure": "rythme_cardiaque",
+            "valeur": 72.6,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T04:52:11",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-042",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T04:52:11",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-043",
+            "mesure": "hydratation",
+            "valeur": 76,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:52:11",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-044",
+            "mesure": "activite",
+            "valeur": 42,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T04:52:11",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-045",
+            "mesure": "fatigue",
+            "valeur": 3.2,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:52:11",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-046",
+            "mesure": "rythme_cardiaque",
+            "valeur": 73.8,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T04:53:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-047",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T04:53:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-048",
+            "mesure": "hydratation",
+            "valeur": 76.2,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:53:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-049",
+            "mesure": "activite",
+            "valeur": 41.7,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T04:53:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-050",
+            "mesure": "fatigue",
+            "valeur": 4,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:53:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-051",
+            "mesure": "rythme_cardiaque",
+            "valeur": 74.6,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T04:54:39",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-052",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T04:54:39",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-053",
+            "mesure": "hydratation",
+            "valeur": 76.1,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:54:39",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-054",
+            "mesure": "activite",
+            "valeur": 42,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T04:54:39",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-055",
+            "mesure": "fatigue",
+            "valeur": 4.5,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:54:39",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-056",
+            "mesure": "rythme_cardiaque",
+            "valeur": 74.5,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T04:55:25",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-057",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T04:55:25",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-058",
+            "mesure": "hydratation",
+            "valeur": 75.8,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:55:25",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-059",
+            "mesure": "activite",
+            "valeur": 42.5,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T04:55:25",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-060",
+            "mesure": "fatigue",
+            "valeur": 4.6,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:55:25",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-061",
+            "mesure": "rythme_cardiaque",
+            "valeur": 73.3,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T04:56:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-062",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T04:56:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-063",
+            "mesure": "hydratation",
+            "valeur": 75.5,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:56:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-064",
+            "mesure": "activite",
+            "valeur": 43,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T04:56:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-065",
+            "mesure": "fatigue",
+            "valeur": 3.9,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:56:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-066",
+            "mesure": "rythme_cardiaque",
+            "valeur": 73.2,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T04:59:31",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-067",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T04:59:31",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-068",
+            "mesure": "hydratation",
+            "valeur": 75.9,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:59:31",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-069",
+            "mesure": "activite",
+            "valeur": 42.2,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T04:59:31",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-070",
+            "mesure": "fatigue",
+            "valeur": 3.7,
+            "unite": "%",
+            "horodatage": "2026-12-04T04:59:31",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-071",
+            "mesure": "rythme_cardiaque",
+            "valeur": 74.1,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T05:00:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-072",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T05:00:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-073",
+            "mesure": "hydratation",
+            "valeur": 76.2,
+            "unite": "%",
+            "horodatage": "2026-12-04T05:00:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-074",
+            "mesure": "activite",
+            "valeur": 41.7,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T05:00:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-075",
+            "mesure": "fatigue",
+            "valeur": 4.2,
+            "unite": "%",
+            "horodatage": "2026-12-04T05:00:27",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-076",
+            "mesure": "rythme_cardiaque",
+            "valeur": 75.1,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T05:01:14",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-077",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T05:01:14",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-078",
+            "mesure": "hydratation",
+            "valeur": 76.3,
+            "unite": "%",
+            "horodatage": "2026-12-04T05:01:14",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-079",
+            "mesure": "activite",
+            "valeur": 41.7,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T05:01:14",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-080",
+            "mesure": "fatigue",
+            "valeur": 4.8,
+            "unite": "%",
+            "horodatage": "2026-12-04T05:01:14",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-081",
+            "mesure": "rythme_cardiaque",
+            "valeur": 74.7,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T05:02:57",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-082",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T05:02:57",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-083",
+            "mesure": "hydratation",
+            "valeur": 76,
+            "unite": "%",
+            "horodatage": "2026-12-04T05:02:57",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-084",
+            "mesure": "activite",
+            "valeur": 42.3,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T05:02:57",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-085",
+            "mesure": "fatigue",
+            "valeur": 4.6,
+            "unite": "%",
+            "horodatage": "2026-12-04T05:02:57",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-086",
+            "mesure": "rythme_cardiaque",
+            "valeur": 73.5,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T05:03:44",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-087",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T05:03:44",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-088",
+            "mesure": "hydratation",
+            "valeur": 75.7,
+            "unite": "%",
+            "horodatage": "2026-12-04T05:03:44",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-089",
+            "mesure": "activite",
+            "valeur": 42.8,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T05:03:44",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-090",
+            "mesure": "fatigue",
+            "valeur": 3.9,
+            "unite": "%",
+            "horodatage": "2026-12-04T05:03:44",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-091",
+            "mesure": "rythme_cardiaque",
+            "valeur": 71.9,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T05:04:30",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-092",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T05:04:30",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-093",
+            "mesure": "hydratation",
+            "valeur": 75.6,
+            "unite": "%",
+            "horodatage": "2026-12-04T05:04:30",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-094",
+            "mesure": "activite",
+            "valeur": 42.9,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T05:04:30",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-095",
+            "mesure": "fatigue",
+            "valeur": 2.9,
+            "unite": "%",
+            "horodatage": "2026-12-04T05:04:30",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-096",
+            "mesure": "rythme_cardiaque",
+            "valeur": 70.7,
+            "unite": "bpm",
+            "horodatage": "2026-12-04T05:05:31",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-097",
+            "mesure": "temperature_corporelle",
+            "valeur": 36.7,
+            "unite": "°C",
+            "horodatage": "2026-12-04T05:05:31",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-098",
+            "mesure": "hydratation",
+            "valeur": 75.7,
+            "unite": "%",
+            "horodatage": "2026-12-04T05:05:31",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-099",
+            "mesure": "activite",
+            "valeur": 42.5,
+            "unite": "pas\/min",
+            "horodatage": "2026-12-04T05:05:31",
+            "etat": "recente",
+            "simulation": true
+        },
+        {
+            "id": "MES-100",
+            "mesure": "fatigue",
+            "valeur": 2.1,
+            "unite": "%",
+            "horodatage": "2026-12-04T05:05:31",
+            "etat": "recente",
+            "simulation": true
+        }
+    ],
+    "forcage": [],
+    "absences": [],
+    "depassements": [],
+    "schema_version": 1
+}

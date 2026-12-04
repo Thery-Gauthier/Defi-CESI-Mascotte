@@ -1,0 +1,9 @@
+.env
+pole2/data/config_admin.json
+pole2/data/sauvegardes/
+pole2/data/**/*.bak
+pole2/data/**/*.lock
+pole2/data/**/*.tmp.*
+pole3/data/**/*.lock
+pole3/data/**/*.bak
+pole3/data/**/*.tmp.*

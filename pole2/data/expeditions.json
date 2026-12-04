@@ -1,0 +1,35 @@
+{
+    "schema_version": 1,
+    "enregistrements": [
+        {
+            "id": "EXP-001",
+            "nom_mission": "Raid court terminé (fictif)",
+            "destination": "Désert du Namib (fictif)",
+            "date_depart": "2026-11-28T02:05:37",
+            "duree_prevue_heures": 48,
+            "statut": "terminee",
+            "description": "Données fictives de simulation. Aucun capteur réel n'est connecté. Mission inspirée du sujet « Seul dans le Namib ».",
+            "simulation": true
+        },
+        {
+            "id": "EXP-002",
+            "nom_mission": "Raid interrompu pour chaleur simulée",
+            "destination": "Désert du Namib (fictif)",
+            "date_depart": "2026-11-25T02:05:37",
+            "duree_prevue_heures": 48,
+            "statut": "interrompue",
+            "description": "Données fictives de simulation. Aucun capteur réel n'est connecté. Mission inspirée du sujet « Seul dans le Namib ».",
+            "simulation": true
+        },
+        {
+            "id": "EXP-003",
+            "nom_mission": "Seul dans le Namib — démonstration",
+            "destination": "Désert du Namib (fictif)",
+            "date_depart": "2026-12-04T00:05:39",
+            "duree_prevue_heures": 96,
+            "statut": "en_cours",
+            "description": "Données fictives de simulation. Aucun capteur réel n'est connecté. Mission inspirée du sujet « Seul dans le Namib ».",
+            "simulation": true
+        }
+    ]
+}

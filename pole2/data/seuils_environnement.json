@@ -1,0 +1,23 @@
+{
+    "temperature_c": {
+        "bas_attention": 5,
+        "bas_critique": -5,
+        "haut_attention": 32,
+        "haut_critique": 38
+    },
+    "humidite_pourcent": {
+        "bas_attention": 20,
+        "bas_critique": 10,
+        "haut_attention": 85,
+        "haut_critique": 95
+    },
+    "vent_kmh": {
+        "bas_attention": null,
+        "bas_critique": null,
+        "haut_attention": 40,
+        "haut_critique": 60
+    },
+    "modifie_par": "valeurs proposées, à valider avec les pôles 1 et 3",
+    "modifie_le": null,
+    "schema_version": 1
+}

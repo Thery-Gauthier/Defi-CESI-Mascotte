@@ -1,0 +1,13 @@
+{
+    "derniere_confirmation": "2026-12-04T02:05:40Z",
+    "echeance": "2026-12-04T02:07:40Z",
+    "immobilite_depuis": null,
+    "position": {
+        "latitude": -24.7496,
+        "longitude": 15.300400000000002,
+        "horodatage": "2026-12-04T02:05:40Z",
+        "simulation": true,
+        "etat": "recente"
+    },
+    "schema_version": 1
+}

@@ -1,0 +1,8 @@
+{
+    "intervalle_confirmation_s": 120,
+    "delai_escalade_s": 30,
+    "immobilite_s": 90,
+    "distance_ecart_m": 80,
+    "commentaire": "Délais courts pour la démonstration. Une valeur réaliste, par exemple 1800 secondes, se change dans ce fichier.",
+    "schema_version": 1
+}
